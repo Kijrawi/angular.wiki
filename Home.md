@@ -1,5 +1,5 @@
 
-** example **
+**expression example**
 ```
 {{"Hello," + "AngularJS"}} //--> Hello,AngularJS
 {{2 + 2}} //--> 4
