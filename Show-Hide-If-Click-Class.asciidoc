@@ -4,16 +4,28 @@ ng-show="เงื่อนไข หรือ ฟังก์ชั่น"
 
 <div ng-show="checked">
 ```
+
 **Hide**
 ```
 ng-hide="เงื่อนไข หรือ ฟังก์ชั่น"
 
 <div ng-hide="checked">
 ```
+
 **If**
 ```
 ng-if="เงื่อนไข หรือ ฟังก์ชั่น"
 
 <input type="checkbox" ng-model="checked" />
 <span ng-if="checked">Show when check the box</span>
+```
+
+**Click**
+```
+<div ng-click="การกำหนดค่า/ฟังก์ชั่น">
+```
+
+**Class**
+```
+<div ng-class="{'ชื่อ Class' : เงื่อนไข/ฟังก์ชั่น}">
 ```
