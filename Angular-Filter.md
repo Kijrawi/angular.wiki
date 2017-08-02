@@ -2,10 +2,17 @@
 {{ข้อมูล | filter ที่ใช้}}
 ng-repeat="ข้อมูล in Array | filter ที่ใช้"
 ```
+**Currency**
 ```
-<div ng-app>
-     <p>My money:{{55555|currency}}</p><!--ผลลัพท์ 55,555 $-->
-     <p>My money:{{55555|currency:'บาท'}}</p><!--ผลลัพท์ 55,555 บาท-->
-     <p>My money:{{55555|currency:' '}}</p><!--ผลลัพท์ 55,555-->
-</div>
+// Default is $
+{{55555 | currency}} //--> $55,555.00
+{{55555 | currency:'฿'}} //--> ฿55,555.00
+{{5000.50 | currency:''}} //--> 5,000.50
+```
+**Date**
+```
+// Default is $
+{{55555 | currency}} //--> $55,555.00
+{{55555 | currency:'฿'}} //--> ฿55,555.00
+{{5000.50 | currency:''}} //--> 5,000.50
 ```
