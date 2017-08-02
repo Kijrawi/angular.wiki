@@ -21,7 +21,7 @@ $scope.persons = [
 
 **Display**
 ```
-ng-repeat="ชื่อตัวแปรที่จะเรียก in ตัวแปร Array"
-
-<div class="list-group-item" ng-repeat="person in persons"> {{}}</dev>
+<div class="list-group-item" ng-repeat="person in persons">
+    {{person.name}}
+</div>
 ```
