@@ -1,4 +1,4 @@
-**expression**
+**Expression**
 ```
 {{"Hello," + "AngularJS"}} //--> Hello,AngularJS
 {{2 + 2}} //--> 4
@@ -10,7 +10,7 @@
 <p>Text is {{text}}</p>
 ```
 
-**module**
+**Module**
 ```
 // ประกาศ
 var app = angular.module('application', []);//ชื่อโมดูล, โมดูลที่เกี่ยวข้อง
@@ -19,7 +19,7 @@ var app = angular.module('application', []);//ชื่อโมดูล, โ�
 ng-app="ชื่อ Module"
 ```
 
-**image**
+**Image**
 ```
 $scope.person = {
         name: 'Pai',
@@ -28,3 +28,9 @@ $scope.person = {
 
 <img ng-src="{{person.image}}" />
 ```
+
+**Submit**
+```
+<form ng-submit="ฟังก์ชั่น/เงื่อนไข">
+```
+
