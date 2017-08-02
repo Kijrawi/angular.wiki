@@ -25,7 +25,7 @@ this.name = "xyz";
 // หรือใช้ $scope โดยการเพิ่มลงในพารามิเตอร์ของ controller
 app.controller('myController', function ($scope) { });
 
-// แสดงค่า
+// แสดงค่า name
 {{name}}
 ```
 **class**
