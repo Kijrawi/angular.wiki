@@ -21,7 +21,7 @@ $scope.persons = [
 
 **Display**
 ```
-<div class="list-group-item" ng-repeat="person in persons">
+<div ng-repeat="person in persons">
     {{person.name}}
 </div>
 ```
