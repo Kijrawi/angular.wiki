@@ -1,7 +1,7 @@
 
 ```
-{{"Hello," + "AngularJS"}} // Output: Hello,AngularJS
-{{2 + 2}} // Output: 4
+{{"Hello," + "AngularJS"}} //--> Hello,AngularJS
+{{2 + 2}} //--> 4
 ```
 **module**
 ```
