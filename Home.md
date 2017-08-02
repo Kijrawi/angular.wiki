@@ -10,3 +10,23 @@ ng-controller="ชื่อของ Controller as ชื่อเรียก�
 ```
 class="list-group-item"
 ```
+```
+$scope.search = function () {
+
+        if ($scope.userId.length ||
+            $scope.adminUserId.length ||
+            $scope.eventObj ||
+            $scope.channelCode.length ||
+            $scope.dates.fromDate.length ||
+            $scope.dates.toDate.length) {
+
+            console.log("Trigger ES");
+            $scope.searchEnabled = !$scope.searchEnabled;
+            $rootScope.searchEnabled = !$rootScope.searchEnabled;
+        }
+        $scope.allExpanded = false;
+        $scope.showAuditlogList = true;
+        $scope.showUserEvenTimeline = false;
+
+    }
+```
