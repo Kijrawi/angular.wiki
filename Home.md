@@ -12,6 +12,7 @@ var app = angular.module('application', []);//ชื่อโมดูล, โ�
 ng-app="ชื่อ Module"
 ```
 **ng-controller**
+ฟหกด
 ```
 ng-controller="ชื่อของ Controller as ชื่อเรียกในส่วนนี้(Alias)"
 ```
