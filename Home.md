@@ -4,6 +4,12 @@
 {{2 + 2}} //--> 4
 ```
 
+**Model View**
+```
+<input type="text" ng-model="text" />
+<p>Text is {{text}}</p>
+```
+
 **module**
 ```
 // ประกาศ
