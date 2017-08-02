@@ -1,11 +1,11 @@
-
+** expression example **
 ```
 {{"Hello," + "AngularJS"}} //--> Hello,AngularJS
 {{2 + 2}} //--> 4
 ```
 **module**
 ```
-var app = angular.module('application', []);//ชื่อโมดูล, โมดูลที่เกี่ยวข้อง(จะกล่าวถึงในภายหลัง)
+var app = angular.module('application', []);//ชื่อโมดูล, โมดูลที่เกี่ยวข้อง
 ```
 **ng-controller**
 ```
